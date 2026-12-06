@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thai Express Inc | Import, Export &amp; Freight Services</title>
+<meta name="description" content="Thai Express Inc moves freight by ocean and road: importing, exporting, warehousing, and lower-48 expedited, FTL, LTL and intermodal trucking. Based in Mt. Prospect, IL.">
+<style>
+:root{--teal:#0f766e;--navy:#0b2545;--light:#f2f7f7;--text:#1f2937;--muted:#5b6673}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);line-height:1.6}
+a{color:var(--teal)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.logo{color:#fff;font-weight:800;font-size:1.25rem;text-decoration:none}
+.logo span{color:#5eead4}
+nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0}
+nav a{color:#fff;text-decoration:none;font-weight:600}
+nav a:hover{color:#5eead4}
+#menu{display:none;background:none;border:1px solid #fff;color:#fff;border-radius:6px;padding:6px 12px;font-size:1rem}
+.hero{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;padding:90px 0}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 16px;max-width:760px}
+.hero p{font-size:1.15rem;max-width:620px;margin:0 0 28px}
+.btn{display:inline-block;background:#fff;color:var(--navy);padding:13px 26px;border-radius:8px;font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
+.btn.dark{background:var(--teal);color:#fff}
+section{padding:70px 0}
+section.alt{background:var(--light)}
+h2{color:var(--navy);font-size:2rem;margin:0 0 10px}
+.lead{color:var(--muted);max-width:680px;margin:0 0 30px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{border:2px solid var(--teal);background:#fff;color:var(--teal);padding:10px 20px;border-radius:999px;font-weight:700;cursor:pointer;font-size:1rem}
+.tabs button[aria-selected=true]{background:var(--teal);color:#fff}
+.panel{display:none}.panel.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #dbe5e5;border-radius:12px;padding:24px}
+.card h3{margin:0 0 8px;color:var(--navy)}
+.card p{margin:0;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem}
+input,select,textarea{width:100%;padding:11px;border:1px solid #b9c6c6;border-radius:8px;font:inherit;margin-top:4px}
+#msg{font-weight:600;min-height:1.4em}
+footer{background:var(--navy);color:#cbd5e1;padding:28px 0;text-align:center;font-size:.95rem}
+footer a{color:#5eead4}
+@media(max-width:760px){
+#menu{display:block}
+nav ul{display:none;position:absolute;left:0;right:0;top:64px;background:var(--navy);flex-direction:column;gap:0;padding:8px 20px 16px}
+nav ul.open{display:flex}
+nav li a{display:block;padding:12px 0}
+.contact{grid-template-columns:1fr}
+.hero{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top">Thai Express <span>Inc</span></a>
+<button id="menu" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+<nav><ul id="nav">
+<li><a href="#services">Services</a></li>
+<li><a href="#trucking">Trucking</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#quote">Get a Quote</a></li>
+</ul></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Freight that gets where it needs to go.</h1>
+<p>Importing, exporting, ocean freight, warehousing and trucking across the lower 48, handled by one team out of the Chicago area.</p>
+<a class="btn" href="#quote">Request a quote</a>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>Our services</h2>
+<p class="lead">From the port to your door, we help you move cargo in and out of the country and store it along the way.</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-p="p1">Importing</button>
+<button role="tab" aria-selected="false" data-p="p2">Exporting</button>
+<button role="tab" aria-selected="false" data-p="p3">Ocean freight</button>
+<button role="tab" aria-selected="false" data-p="p4">Warehousing</button>
+</div>
+<div class="panel on" id="p1"><div class="card"><h3>Importing</h3><p>We coordinate inbound shipments from overseas suppliers, from booking and tracking through delivery to your facility, so your goods arrive on schedule.</p></div></div>
+<div class="panel" id="p2"><div class="card"><h3>Exporting</h3><p>Sending product abroad? We arrange pickup, container loading and routing to your overseas buyers, with clear updates at each step.</p></div></div>
+<div class="panel" id="p3"><div class="card"><h3>Ocean freight</h3><p>Full-container ocean shipping for importers and exporters, with a dedicated contact who tracks your cargo from origin port to destination.</p></div></div>
+<div class="panel" id="p4"><div class="card"><h3>Warehousing</h3><p>Short and longer-term storage for your freight, so you can hold inventory near the port or inland until you are ready to ship.</p></div></div>
+</div></section>
+
+<section id="trucking" class="alt"><div class="wrap">
+<h2>Trucking in the lower 48</h2>
+<p class="lead">Ground options sized to your shipment and your deadline.</p>
+<div class="grid">
+<div class="card"><h3>Expedited</h3><p>Time-critical loads moved quickly when a delivery cannot wait.</p></div>
+<div class="card"><h3>Full truckload (FTL)</h3><p>A whole trailer dedicated to your freight, direct from pickup to delivery.</p></div>
+<div class="card"><h3>Less than truckload (LTL)</h3><p>Share trailer space and pay only for what you ship.</p></div>
+<div class="card"><h3>Intermodal</h3><p>Rail and truck combined for cost-effective long-haul moves.</p></div>
+</div>
+</div></section>
+
+<section id="quote"><div class="wrap">
+<h2>Get a quote</h2>
+<p class="lead">Tell us about your shipment and we will get back to you.</p>
+<div class="contact">
+<form id="qf">
+<label>Name<input name="name" required maxlength="200" autocomplete="name"></label>
+<label>Email<input name="email" type="email" required maxlength="320" autocomplete="email"></label>
+<label>Service<select name="service">
+<option>Importing</option><option>Exporting</option><option>Ocean freight</option><option>Warehousing</option>
+<option>Expedited</option><option>Full truckload (FTL)</option><option>Less than truckload (LTL)</option><option>Intermodal</option>
+</select></label>
+<label>Containers per year<input name="containers_per_year" maxlength="100" placeholder="e.g. 12"></label>
+<label>Details<textarea name="details" rows="4" maxlength="5000"></textarea></label>
+<button class="btn dark" type="submit">Send request</button>
+<div id="msg" role="status"></div>
+</form>
+<div id="contact">
+<h3 style="color:var(--navy);margin-top:0">Contact us</h3>
+<p><strong>Phone</strong><br><a href="tel:+13123509197">312-350-9197</a></p>
+<p><strong>Email</strong><br><a href="mailto:operation@thaiexpressinc.com">operation@thaiexpressinc.com</a></p>
+<p><strong>Address</strong><br>1699 Wall St, STE 550-I<br>Mt. Prospect, IL 60056</p>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="yr"></span> Thai Express Inc &middot; 1699 Wall St, STE 550-I, Mt. Prospect, IL 60056 &middot; <a href="mailto:operation@thaiexpressinc.com">operation@thaiexpressinc.com</a></div></footer>
+
+<script>
+var SB_URL='https://ghfnaohklarqawtpdpbh.supabase.co';
+var SB_KEY='sb_publishable_9BuLEqOYI_sNfn8odhEnwg_8LSdtjuL';
+document.getElementById('yr').textContent=new Date().getFullYear();
+var menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected','false')});
+document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+b.setAttribute('aria-selected','true');document.getElementById(b.dataset.p).classList.add('on')})});
+var f=document.getElementById('qf'),msg=document.getElementById('msg');
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var d=Object.fromEntries(new FormData(f).entries());
+msg.style.color='#1f2937';msg.textContent='Sending...';
+fetch(SB_URL+'/rest/v1/quote_requests',{method:'POST',headers:{'apikey':SB_KEY,'Authorization':'Bearer '+SB_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(d)})
+.then(function(r){if(!r.ok)throw new Error(r.status);f.reset();msg.style.color='#0f766e';msg.textContent='Thank you! We received your request and will be in touch soon.'})
+.catch(function(){msg.style.color='#b91c1c';msg.innerHTML='Sorry, that did not go through. Please email <a href="mailto:operation@thaiexpressinc.com">operation@thaiexpressinc.com</a> or call 312-350-9197.'});
+});
+</script>
+</body>
+</html>
