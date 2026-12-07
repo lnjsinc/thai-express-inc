@@ -19,15 +19,21 @@ nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0}
 nav a{color:#fff;text-decoration:none;font-weight:600}
 nav a:hover{color:#5eead4}
 #menu{display:none;background:none;border:1px solid #fff;color:#fff;border-radius:6px;padding:6px 12px;font-size:1rem}
-.hero{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;padding:90px 0}
+.hero{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;padding:70px 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 16px;max-width:760px}
 .hero p{font-size:1.15rem;max-width:620px;margin:0 0 28px}
+.hero img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
 .btn{display:inline-block;background:#fff;color:var(--navy);padding:13px 26px;border-radius:8px;font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
 .btn.dark{background:var(--teal);color:#fff}
 section{padding:70px 0}
 section.alt{background:var(--light)}
 h2{color:var(--navy);font-size:2rem;margin:0 0 10px}
 .lead{color:var(--muted);max-width:680px;margin:0 0 30px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.photo{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 8px 24px rgba(11,37,69,.18)}
+.pair{display:grid;grid-template-columns:3fr 2fr;gap:20px;margin-bottom:30px}
+.pair img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px;box-shadow:0 8px 24px rgba(11,37,69,.18)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .tabs button{border:2px solid var(--teal);background:#fff;color:var(--teal);padding:10px 20px;border-radius:999px;font-weight:700;cursor:pointer;font-size:1rem}
 .tabs button[aria-selected=true]{background:var(--teal);color:#fff}
@@ -49,7 +55,10 @@ nav ul{display:none;position:absolute;left:0;right:0;top:64px;background:var(--n
 nav ul.open{display:flex}
 nav li a{display:block;padding:12px 0}
 .contact{grid-template-columns:1fr}
-.hero{padding:60px 0}
+.hero{padding:44px 0}
+.hero .wrap{grid-template-columns:1fr;gap:28px}
+.split{grid-template-columns:1fr}
+.pair{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -67,14 +76,19 @@ nav li a{display:block;padding:12px 0}
 
 <main id="top">
 <div class="hero"><div class="wrap">
+<div>
 <h1>Freight that gets where it needs to go.</h1>
 <p>Importing, exporting, ocean freight, warehousing and trucking across the lower 48, handled by one team out of the Chicago area.</p>
 <a class="btn" href="#quote">Request a quote</a>
+</div>
+<img src="ship-hero.jpg" width="1400" height="785" alt="Thai Express Inc container ship loaded with containers at sea">
 </div></div>
 
 <section id="services"><div class="wrap">
 <h2>Our services</h2>
 <p class="lead">From the port to your door, we help you move cargo in and out of the country and store it along the way.</p>
+<div class="split">
+<div>
 <div class="tabs" role="tablist">
 <button role="tab" aria-selected="true" data-p="p1">Importing</button>
 <button role="tab" aria-selected="false" data-p="p2">Exporting</button>
@@ -85,11 +99,18 @@ nav li a{display:block;padding:12px 0}
 <div class="panel" id="p2"><div class="card"><h3>Exporting</h3><p>Sending product abroad? We arrange pickup, container loading and routing to your overseas buyers, with clear updates at each step.</p></div></div>
 <div class="panel" id="p3"><div class="card"><h3>Ocean freight</h3><p>Full-container ocean shipping for importers and exporters, with a dedicated contact who tracks your cargo from origin port to destination.</p></div></div>
 <div class="panel" id="p4"><div class="card"><h3>Warehousing</h3><p>Short and longer-term storage for your freight, so you can hold inventory near the port or inland until you are ready to ship.</p></div></div>
+</div>
+<img class="photo" src="ship-ocean.jpg" width="1200" height="685" loading="lazy" alt="Container ship carrying stacked containers across the ocean at sunset">
+</div>
 </div></section>
 
 <section id="trucking" class="alt"><div class="wrap">
 <h2>Trucking in the lower 48</h2>
 <p class="lead">Ground options sized to your shipment and your deadline.</p>
+<div class="pair">
+<img src="truck-banner.jpg" width="1400" height="784" loading="lazy" alt="Thai Express Inc semi truck and trailer driving on the highway at sunset">
+<img src="truck-road.jpg" width="1200" height="599" loading="lazy" alt="Thai Express Inc semi truck hauling a trailer down the interstate">
+</div>
 <div class="grid">
 <div class="card"><h3>Expedited</h3><p>Time-critical loads moved quickly when a delivery cannot wait.</p></div>
 <div class="card"><h3>Full truckload (FTL)</h3><p>A whole trailer dedicated to your freight, direct from pickup to delivery.</p></div>
